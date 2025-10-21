@@ -1,0 +1,8 @@
+[package]
+name = "uniql"
+version = "0.0.1"
+description = "Count unique characters in input strings"
+categories = ["command-line-utilities"]
+edition = "2024"
+
+[dependencies]
